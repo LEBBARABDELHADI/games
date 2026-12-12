@@ -1,0 +1,34 @@
+{
+  "name": "games",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "npm run test:jeux && npm run test:tarzan && npm run test:kart && npm run test:course && npm run test:motssecrets",
+    "test:jeux": "node --test outils/jeux/moteur.test.mjs outils/jeux/croix.test.mjs",
+    "test:tarzan": "node --test outils/tarzan/moteur.test.mjs outils/tarzan/progression.test.mjs",
+    "test:kart": "node --test outils/kart/partie.test.mjs outils/kart/progression.test.mjs outils/kart/musique.test.mjs outils/kart/modele.test.mjs",
+    "test:course": "node --test outils/course/piste.test.mjs outils/course/voiture.test.mjs outils/course/course.test.mjs outils/course/fiche.test.mjs outils/course/progression.test.mjs outils/course/camera.test.mjs",
+    "test:motssecrets": "node --test outils/motssecrets/moteur.test.mjs outils/motssecrets/reseau.test.mjs",
+    "verifier:relais": "node outils/motssecrets/verifier-relais.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.15.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "vite": "^8.0.12"
+  }
+}
